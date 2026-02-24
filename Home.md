@@ -1,1 +1,7 @@
-Welcome to the calude-code-bi wiki!
+# calude-code-bi Wiki
+
+プロジェクトのWikiへようこそ。
+
+## ページ一覧
+
+- [コードレビュールール](コードレビュールール)
